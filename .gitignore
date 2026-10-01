@@ -11,6 +11,9 @@ out/
 RPMS/
 .apptool/
 .version
+
+# Резервные копии скрипта scripts/rename-package.*
+.rename-backup/
 *.rpm
 *.pck
 

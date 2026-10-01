@@ -43,7 +43,19 @@ git push origin 1.0.0
 ## Как адаптировать под свой проект
 
 - Замените файлы Godot-проекта (`project.godot`, сцены, скрипты). Рендерер должен быть **Compatibility** - шаблоны Авроры поддерживают только его.
-- Смените имя пакета в `rpm/*.spec`, `rpm/*.desktop` (имена файлов, `Icon`, `Exec`, `OrganizationName`, `ApplicationName`) и `SPEC_FILE` в `ci/build_rpm.sh`. Имя пакета имеет вид `организация.приложение`.
+- Смените организацию, имя пакета, Summary и отображаемые названия (по умолчанию и русское) скриптом, он сам обновит `rpm/*.spec`, `rpm/*.desktop` (с переименованием файлов), `SPEC_FILE` в `ci/build_rpm.sh` и ссылки в этом README. Имя пакета имеет вид `организация.приложение`:
+
+  ```bash
+  # Linux / macOS
+  bash scripts/rename-package.sh
+  ```
+
+  ```powershell
+  # Windows
+  powershell -ExecutionPolicy Bypass -File scripts\rename-package.ps1
+  ```
+
+  Без параметров скрипт спрашивает значения (Enter оставляет текущее). Можно передать их аргументами (`--organization`, `--app-name`, `--summary`, `--name`, `--name-ru`, `--dry-run`, `--yes` для bash и `-Organization`, `-AppName`, `-Summary`, `-DisplayName`, `-DisplayNameRu`, `-DryRun`, `-Yes` для PowerShell). Перед записью создаётся копия в `.rename-backup/`. Название проекта в `project.godot` (`config/name`) скрипт не трогает.
 - Замените иконки в `icons/`.
 
 ## Локальная сборка (без CI)
