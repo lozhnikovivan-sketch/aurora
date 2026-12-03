@@ -7,8 +7,8 @@
 #   ARCH     aarch64 and/or armv7hl (default: both)
 set -eu
 
-GODOT_RELEASE_URL="https://github.com/savegame/godot/releases/download/4.4.1-auroraos-4"
-GODOT_EDITOR_FILE="Godot.linuxbsd.editor.x86_64"
+GODOT_RELEASE_URL="https://github.com/savegame/godot/releases/download/4.7.2-auroraos1"
+GODOT_EDITOR_FILE="Godot_v4.7.2-auroraos1_linux.x86_64"
 PCK_PRESET_NAME="Linux"
 SPEC_FILE="rpm/ru.pmifi.godotdemo.spec"
 CACHE_DIR="${CACHE_DIR:-/tmp/godot-aurora-cache}"
