@@ -67,8 +67,8 @@ echo ">> Using signing key ${SIGN_KEY} and certificate ${SIGN_CERT}"
 
 for architecture in ${ARCHITECTURES}; do
     case "${architecture}" in
-        aarch64) template_file="godot.auroraos.template_release.arm64" ;;
-        armv7hl) template_file="godot.auroraos.template_release.arm32" ;;
+        aarch64) template_file="auroraos_release.arm64" ;;
+        armv7hl) template_file="auroraos_release.arm32" ;;
         *)
             echo "ERROR: unsupported architecture: ${architecture}" >&2
             exit 1
