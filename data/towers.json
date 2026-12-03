@@ -1,0 +1,112 @@
+{
+  "machine_gun": {
+    "id": "machine_gun",
+    "display_name": "Пулемёт",
+    "build_cost": 50,
+    "attack_radius": 150.0,
+    "damage": 8.0,
+    "fire_rate": 4.0,
+    "damage_type": "physical",
+    "attack_type": "single",
+    "upgrade_costs": [
+      40,
+      60,
+      90
+    ],
+    "upgrade_multipliers": {
+      "damage": 1.5,
+      "radius": 1.15,
+      "fire_rate": 1.2
+    },
+    "target_rule": "first",
+    "projectile_speed": 500.0,
+    "projectile_path": "res://assets/sprites/projectiles/projectile_bullet.svg",
+    "sprite_path": "res://assets/sprites/towers/tower_machine_gun.svg",
+    "color": "72e4b1",
+    "aoe_radius": 0.0,
+    "description": "Быстрый огонь · физический урон"
+  },
+  "cannon": {
+    "id": "cannon",
+    "display_name": "Пушка",
+    "build_cost": 100,
+    "attack_radius": 200.0,
+    "damage": 40.0,
+    "fire_rate": 0.5,
+    "damage_type": "physical",
+    "attack_type": "area",
+    "upgrade_costs": [
+      80,
+      120,
+      160
+    ],
+    "upgrade_multipliers": {
+      "damage": 1.6,
+      "radius": 1.1,
+      "fire_rate": 1.15
+    },
+    "target_rule": "nearest",
+    "projectile_speed": 300.0,
+    "projectile_path": "res://assets/sprites/projectiles/projectile_cannon.svg",
+    "sprite_path": "res://assets/sprites/towers/tower_cannon.svg",
+    "color": "ffcb78",
+    "aoe_radius": 62.0,
+    "description": "Тяжёлый снаряд · взрыв 62 м"
+  },
+  "slow": {
+    "id": "slow",
+    "display_name": "Замедлитель",
+    "build_cost": 75,
+    "attack_radius": 120.0,
+    "damage": 3.0,
+    "fire_rate": 1.0,
+    "damage_type": "energy",
+    "attack_type": "slow",
+    "slow_effect": 0.5,
+    "slow_duration": 3.0,
+    "upgrade_costs": [
+      50,
+      80,
+      120
+    ],
+    "upgrade_multipliers": {
+      "damage": 1.4,
+      "radius": 1.2,
+      "fire_rate": 1.2
+    },
+    "target_rule": "weakest",
+    "projectile_speed": 400.0,
+    "projectile_path": "res://assets/sprites/projectiles/projectile_bullet.svg",
+    "sprite_path": "res://assets/sprites/towers/tower_slow.svg",
+    "color": "7edbff",
+    "aoe_radius": 0.0,
+    "description": "Энергия · замедление на 50%"
+  },
+  "area": {
+    "id": "area",
+    "display_name": "Область",
+    "build_cost": 150,
+    "attack_radius": 180.0,
+    "damage": 25.0,
+    "fire_rate": 0.8,
+    "damage_type": "energy",
+    "attack_type": "area",
+    "upgrade_costs": [
+      100,
+      150,
+      200
+    ],
+    "upgrade_multipliers": {
+      "damage": 1.5,
+      "radius": 1.15,
+      "fire_rate": 1.2
+    },
+    "target_rule": "nearest",
+    "projectile_speed": 350.0,
+    "projectile_path": "res://assets/sprites/projectiles/projectile_cannon.svg",
+    "sprite_path": "res://assets/sprites/towers/tower_area.svg",
+    "color": "bf9bff",
+    "aoe_radius": 85.0,
+    "description": "Энергетический взрыв · радиус 85 м"
+  }
+}

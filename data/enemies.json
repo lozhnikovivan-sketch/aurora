@@ -1,0 +1,62 @@
+{
+  "normal": {
+    "id": "normal",
+    "display_name": "Обычный",
+    "max_hp": 50.0,
+    "speed": 80.0,
+    "base_damage": 10,
+    "reward": 15,
+    "armor_type": "none",
+    "armor_reduction": 0.0,
+    "sprite_path": "res://assets/sprites/enemies/enemy_normal.svg",
+    "is_boss": false
+  },
+  "fast": {
+    "id": "fast",
+    "display_name": "Быстрый",
+    "max_hp": 25.0,
+    "speed": 150.0,
+    "base_damage": 8,
+    "reward": 20,
+    "armor_type": "none",
+    "armor_reduction": 0.0,
+    "sprite_path": "res://assets/sprites/enemies/enemy_fast.svg",
+    "is_boss": false
+  },
+  "heavy": {
+    "id": "heavy",
+    "display_name": "Тяжёлый",
+    "max_hp": 150.0,
+    "speed": 40.0,
+    "base_damage": 15,
+    "reward": 30,
+    "armor_type": "none",
+    "armor_reduction": 0.0,
+    "sprite_path": "res://assets/sprites/enemies/enemy_heavy.svg",
+    "is_boss": false
+  },
+  "armored": {
+    "id": "armored",
+    "display_name": "Бронированный",
+    "max_hp": 80.0,
+    "speed": 60.0,
+    "base_damage": 12,
+    "reward": 35,
+    "armor_type": "physical",
+    "armor_reduction": 0.5,
+    "sprite_path": "res://assets/sprites/enemies/enemy_armored.svg",
+    "is_boss": false
+  },
+  "boss": {
+    "id": "boss",
+    "display_name": "Босс",
+    "max_hp": 800.0,
+    "speed": 30.0,
+    "base_damage": 30,
+    "reward": 200,
+    "armor_type": "physical",
+    "armor_reduction": 0.3,
+    "sprite_path": "res://assets/sprites/enemies/enemy_boss.svg",
+    "is_boss": true
+  }
+}

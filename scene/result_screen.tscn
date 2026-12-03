@@ -1,0 +1,39 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://script/ui/result_screen.gd" id="1_result"]
+
+[node name="result_screen" type="Control"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+script = ExtResource("1_result")
+
+[node name="Background" type="ColorRect" parent="."]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+color = Color(0, 0, 0, 0.7)
+
+[node name="VBox" type="VBoxContainer" parent="Background"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="ResultTitle" type="Label" parent="VBox"]
+layout_mode = 2
+text = "ПОБЕДА!"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Stats" type="Label" parent="VBox"]
+layout_mode = 2
+text = "Волн пройдено: 10"
+horizontal_alignment = 1
+
+[node name="PlayAgain" type="Button" parent="VBox"]
+layout_mode = 2
+text = "Играть снова"
+
+[node name="MainMenu" type="Button" parent="VBox"]
+layout_mode = 2
+text = "В главное меню"
